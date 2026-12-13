@@ -1,0 +1,10 @@
+node_modules/
+build/
+dist/
+.gradle/
+.idea/
+.dart_tool/
+__pycache__/
+*.pyc
+*.log
+.env
